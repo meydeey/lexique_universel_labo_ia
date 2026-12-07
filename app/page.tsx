@@ -5,6 +5,7 @@ import { TermOfTheDay } from "@/components/TermOfTheDay";
 export default function Home() {
   const terms = getAllTerms();
 
+  // eslint-disable-next-line react-hooks/purity -- Pick a term when the static homepage is generated.
   const dayIndex = Math.floor(Math.random() * terms.length);
   const termOfTheDay = terms[dayIndex];
 
